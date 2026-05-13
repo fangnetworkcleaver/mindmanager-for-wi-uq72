@@ -1,4 +1,4 @@
-# 
+# vip MindManager for Windows Module | drag-and-drop + search-functionality offers the most advanced MindManager for Windows module, with drag-and-drop and search-functionality.
 
 
 
